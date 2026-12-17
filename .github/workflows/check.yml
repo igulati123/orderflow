@@ -17,4 +17,37 @@ jobs:
         with:
           node-version: '24'
       - run: mvn -B -ntp clean verify jacoco:report
+      - name: Frontend checks
+        run: cd web && npm ci && npm test && npm run build && npm audit --omit=dev --audit-level=high
+      - name: Launch stack
+        run: |
+          node init.mjs
+          mkdir evidence
+          cp ~/.m2/repository/org/jacoco/org.jacoco.agent/0.8.13/*runtime.jar target/agent.jar
+          docker compose -f compose.yaml -f ci.yaml --profile metrics up -d --build
+          pip install playwright requests
+          python -m playwright install chromium
+          curl -fsS --retry 30 --retry-delay 3 --retry-all-errors http://localhost:8080/actuator/health
+          curl -fsS http://localhost:8080/v3/api-docs > evidence/openapi.json
+      - name: Browser journeys and integration tests
+        run: |
+          source .env
+          export ADMIN_KEY
+          python tests/browser.py
+
+      - name: Coverage
+        run: |
+          docker compose stop api worker
+          for s in api worker; do docker cp "$(docker compose ps -aq $s):/tmp/$s.exec" target/; done
+          cat target/{api,worker}.exec >> target/jacoco.exec
+          mvn -B -ntp jacoco:report
+          cp target/site/jacoco/jacoco.csv evidence/
+          cat evidence/jacoco.csv
+      - if: failure()
+        run: docker compose logs --tail=15 api worker | cut -c1-500
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence
+          path: evidence/
 

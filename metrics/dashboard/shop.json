@@ -1,0 +1,188 @@
+{
+  "title": "OrderFlow operations",
+  "uid": "orderflow",
+  "schemaVersion": 39,
+  "time": {
+    "from": "now-5m",
+    "to": "now"
+  },
+  "refresh": "5s",
+  "panels": [
+    {
+      "id": 1,
+      "title": "Requests / sec",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "shop"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(rate(http_server_requests_seconds_count{uri=~\"/api/.*\"}[30s]))",
+          "legendFormat": "Requests / sec"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "p95 latency (seconds)",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 12,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "shop"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "histogram_quantile(0.95,sum by(le)(rate(http_server_requests_seconds_bucket{uri=~\"/api/.*\"}[30s])))",
+          "legendFormat": "p95 latency (seconds)"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "HTTP errors / sec",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 6,
+        "w": 12,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "shop"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(rate(http_server_requests_seconds_count{status=~\"[45]..\"}[30s]))",
+          "legendFormat": "HTTP errors / sec"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Payments / sec",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 12,
+        "y": 6,
+        "w": 12,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "shop"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(rate(payment_completed_total[30s]))",
+          "legendFormat": "Payments / sec"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Declines",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 12,
+        "w": 12,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "shop"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(payment_declined_total)",
+          "legendFormat": "Declines"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Stock conflicts",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 12,
+        "y": 12,
+        "w": 12,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "shop"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(stock_conflict_total)",
+          "legendFormat": "Stock conflicts"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Processing errors",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 18,
+        "w": 12,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "shop"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(payment_error_total)",
+          "legendFormat": "Processing errors"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "JVM heap (MiB)",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 12,
+        "y": 18,
+        "w": 12,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "shop"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(jvm_memory_used_bytes{area=\"heap\"}) / 1048576",
+          "legendFormat": "JVM heap (MiB)"
+        }
+      ]
+    }
+  ]
+}

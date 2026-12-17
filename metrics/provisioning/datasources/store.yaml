@@ -1,0 +1,7 @@
+apiVersion: 1
+datasources:
+  - name: Shop
+    type: prometheus
+    uid: shop
+    url: http://prometheus:9090
+    isDefault: true

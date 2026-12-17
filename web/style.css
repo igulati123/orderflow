@@ -1,0 +1,263 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f6f7f4;
+  color: #162f30;
+  font:
+    16px/1.45 system-ui,
+    sans-serif;
+}
+header {
+  background: #fff;
+  border-bottom: 1px solid #dfe5e2;
+}
+nav,
+main {
+  width: min(1100px, 92%);
+  margin: auto;
+}
+nav,
+article,
+footer,
+.row,
+.tools,
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+nav {
+  padding: 18px 0;
+}
+main {
+  padding: 42px 0;
+}
+.spacer {
+  flex: 1;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  background: white;
+  border: 1px solid #dae3dd;
+  border-radius: 10px;
+  padding: 10px 15px;
+  max-width: 100%;
+}
+button {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-weight: 600;
+  font-size: 14px;
+}
+button:hover:not(:disabled),
+button[aria-current="true"] {
+  background: #d9eee3;
+  color: #113c34;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+nav button,
+.tile {
+  border: none;
+}
+.brand {
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -1px;
+  padding-left: 0;
+  margin-right: 24px;
+}
+.brand svg {
+  color: #00886a;
+}
+.dark {
+  background: #162f30;
+  color: white;
+}
+.accent {
+  background: #c4f47c;
+  border: none;
+  padding: 11px 19px;
+}
+small {
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #547370;
+}
+h1 {
+  font-size: clamp(36px, 5vw, 56px);
+  letter-spacing: -0.055em;
+  margin: 2px 0 24px;
+}
+.tools {
+  margin-bottom: 24px;
+}
+.tools label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 190px;
+  background: white;
+  border: 1px solid #dae3dd;
+  border-radius: 10px;
+  padding-left: 14px;
+}
+.tools input {
+  border: 0;
+  width: 100%;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+  gap: 20px;
+}
+.card,
+form,
+.panel,
+article {
+  background: #fff;
+  border-radius: 18px;
+  border: 1px solid #e1e7e3;
+  padding: 16px;
+  box-shadow: 0 4px 12px #14353205;
+}
+.tile {
+  width: 100%;
+  padding: 0;
+  display: grid;
+  text-align: left;
+  justify-content: stretch;
+}
+.tile strong {
+  font-size: 21px;
+  letter-spacing: -0.6px;
+  overflow-wrap: anywhere;
+}
+.tile small {
+  margin-top: 10px;
+}
+.art {
+  height: 168px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #dbe6ed;
+  color: #244562;
+}
+.tone1 {
+  background: #efe4d5;
+  color: #784829;
+}
+.tone2 {
+  background: #d6e9df;
+  color: #235647;
+}
+.tone3 {
+  background: #e4e1f3;
+  color: #49407a;
+}
+.art:before {
+  content: "";
+  position: absolute;
+  background: #ffffff59;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 18px #ffffff2a,
+    0 0 0 38px #ffffff24;
+}
+.art svg {
+  transform: rotate(-12deg);
+  filter: drop-shadow(4px 7px 0 #0001);
+}
+.row,
+article {
+  justify-content: space-between;
+  margin-top: 12px;
+}
+.row b {
+  font-size: 18px;
+}
+footer {
+  justify-content: center;
+  margin: 28px;
+}
+form,
+.panel {
+  max-width: 610px;
+  padding: 26px;
+  display: grid;
+  gap: 16px;
+}
+label {
+  display: grid;
+  gap: 6px;
+}
+form label:first-letter {
+  text-transform: uppercase;
+}
+.stats section {
+  flex: 1;
+  padding: 24px;
+}
+.stats h2 {
+  font-size: 36px;
+  margin: 5px 0;
+}
+mark {
+  background: #dcf5e3;
+  color: #20583c;
+  font-size: 13px;
+  letter-spacing: 1px;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 22px;
+}
+[role="alert"] {
+  color: #972e26;
+  background: #feeae1;
+  padding: 16px;
+}
+@media (max-width: 650px) {
+  nav {
+    gap: 4px;
+  }
+  nav button {
+    padding: 8px;
+  }
+  .brand {
+    margin: 0;
+    font-size: 18px;
+  }
+  .spacer {
+    display: none;
+  }
+  main {
+    padding: 24px 0;
+  }
+  .tools label {
+    flex-basis: 100%;
+  }
+  footer {
+    margin: 18px 0;
+  }
+  .stats section {
+    padding: 14px;
+  }
+}

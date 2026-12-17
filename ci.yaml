@@ -1,0 +1,9 @@
+services:
+  api:
+    volumes: ["./target/agent.jar:/agent.jar:ro"]
+    environment:
+      JAVA_TOOL_OPTIONS: -javaagent:/agent.jar=destfile=/tmp/api.exec,includes=shop.*
+  worker:
+    volumes: ["./target/agent.jar:/agent.jar:ro"]
+    environment:
+      JAVA_TOOL_OPTIONS: -javaagent:/agent.jar=destfile=/tmp/worker.exec,includes=shop.*
