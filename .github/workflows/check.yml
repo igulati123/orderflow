@@ -32,7 +32,7 @@ jobs:
       - name: Browser journeys and integration tests
         run: |
           source .env
-          export ADMIN_KEY
+          export ADMIN_KEY CUSTOMER_KEY
           python tests/browser.py
           (lscpu | grep -E 'Model name|^CPU\(s\)|Thread|Core'; free -h; uname -sr; docker compose version; docker compose --profile metrics images; java -version 2>&1; python --version; pip freeze | grep -E '^(requests|playwright)==') > evidence/environment.txt
           (while true; do date -u; docker stats --no-stream --format '{{.Name}} {{.CPUPerc}} {{.MemUsage}}'; sleep 2; done) > evidence/resources.txt &

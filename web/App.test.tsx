@@ -1,7 +1,26 @@
 import React from "react";
-import { test, expect, vi } from "vitest";
-import { fireEvent, render, screen } from "@testing-library/react";
+import { test, expect, vi, afterEach } from "vitest";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import App, { money } from "./App";
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
+test("failed requests show an error and leave navigation usable", async () => {
+  vi.stubGlobal(
+    "fetch",
+    vi.fn(
+      async () =>
+        new Response('{"detail":"Catalog unavailable"}', { status: 503 }),
+    ),
+  );
+  render(<App />);
+  expect((await screen.findByRole("alert")).textContent).toBe(
+    "Catalog unavailable",
+  );
+  fireEvent.click(screen.getByText("Sign in"));
+  expect(screen.getByLabelText("Email")).toBeTruthy();
+});
 test("renders cents as USD", () => expect(money(105)).toBe("$1.05"));
 test("catalog blocks sold out products and asks guests to sign in", async () => {
   vi.stubGlobal(

@@ -23,6 +23,8 @@ with sync_playwright() as playwright:
     expect(page.get_by_text("Reading lamp")).to_be_visible()
     shot("store")
     click("Sign in")
+    login("customer@shop.test", os.environ["CUSTOMER_KEY"])
+    click("Sign out")
     click("Create account")
     login(secrets.token_hex(6)+"@example.org", secrets.token_hex(12), "Register")
     page.get_by_text("Wave microphone").click()

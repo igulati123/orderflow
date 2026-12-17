@@ -85,13 +85,22 @@ public class Shop {
   }
 
   @Bean
-  ApplicationRunner seed(@Value("${ADMIN_KEY}") String pass) {
-    return args ->
+  ApplicationRunner seed(
+    @Value("${ADMIN_KEY}") String pass,
+    @Value("${CUSTOMER_KEY}") String customer
+  ) {
+    return args -> {
       db.update(
         "insert into accounts(email,hash,admin) values(?,?,true) on conflict do nothing",
         "admin@shop.test",
         encoder.encode(pass)
       );
+      db.update(
+        "insert into accounts(email,hash) values(?,?) on conflict do nothing",
+        "customer@shop.test",
+        encoder.encode(customer)
+      );
+    };
   }
 
   record Credentials(

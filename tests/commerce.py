@@ -151,6 +151,13 @@ assert sql(f"select sum(qty) from lines where product={sku}") == "10"
 results["race"] = dict(buyers=100, paid=10, stock_conflicts=90, remaining=0,
                        p95_ms=percentile([ms for _, _, ms in attempts], .95), drain_ms=delay)
 print(results["race"], flush=True)
+latencies = sql(f"""select extract(epoch from (processed-created))*1000
+                    from payments join orders on purchase=id
+                    join lines using(purchase) where product={sku} and paid""")
+elapsed = [float(x) for x in latencies.splitlines()]
+assert len(elapsed) == 10
+results["async_ms"] = dict(samples=elapsed, p50=percentile(elapsed,.5),
+                           p95=percentile(elapsed,.95), failed=10-len(elapsed))
 call(f"admin/orders/{purchase}?status=DELIVERED", admin, "POST", expected=409)
 call(f"orders/{purchase}/cancel", u, "POST", expected=409)
 place(u, expected=409)
