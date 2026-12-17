@@ -1,0 +1,140 @@
+{
+  "commit": "a090bf9a629cc5121e230fd4dea456a2f0182055",
+  "catalog": [
+    {
+      "users": 10,
+      "bypass": false,
+      "seconds": 5.006,
+      "requests": 3924,
+      "rps": 783.9,
+      "errors": 0,
+      "error_pct": 0.0,
+      "p50": 10.35,
+      "p95": 22.45,
+      "p99": 32.67
+    },
+    {
+      "users": 10,
+      "bypass": true,
+      "seconds": 5.003,
+      "requests": 5695,
+      "rps": 1138.3,
+      "errors": 0,
+      "error_pct": 0.0,
+      "p50": 7.67,
+      "p95": 18.8,
+      "p99": 26.89
+    },
+    {
+      "users": 50,
+      "bypass": true,
+      "seconds": 5.026,
+      "requests": 6577,
+      "rps": 1308.5,
+      "errors": 0,
+      "error_pct": 0.0,
+      "p50": 32.08,
+      "p95": 90.87,
+      "p99": 124.46
+    },
+    {
+      "users": 50,
+      "bypass": false,
+      "seconds": 5.018,
+      "requests": 6423,
+      "rps": 1280.0,
+      "errors": 0,
+      "error_pct": 0.0,
+      "p50": 32.07,
+      "p95": 93.07,
+      "p99": 134.97
+    },
+    {
+      "users": 100,
+      "bypass": false,
+      "seconds": 5.041,
+      "requests": 6095,
+      "rps": 1209.1,
+      "errors": 0,
+      "error_pct": 0.0,
+      "p50": 66.65,
+      "p95": 206.38,
+      "p99": 296.49
+    },
+    {
+      "users": 100,
+      "bypass": true,
+      "seconds": 5.042,
+      "requests": 6197,
+      "rps": 1229.0,
+      "errors": 0,
+      "error_pct": 0.0,
+      "p50": 66.33,
+      "p95": 197.61,
+      "p99": 282.62
+    },
+    {
+      "users": 200,
+      "bypass": true,
+      "seconds": 5.089,
+      "requests": 5951,
+      "rps": 1169.4,
+      "errors": 0,
+      "error_pct": 0.0,
+      "p50": 133.05,
+      "p95": 432.01,
+      "p99": 639.77
+    },
+    {
+      "users": 200,
+      "bypass": false,
+      "seconds": 5.089,
+      "requests": 5967,
+      "rps": 1172.4,
+      "errors": 0,
+      "error_pct": 0.0,
+      "p50": 131.76,
+      "p95": 438.34,
+      "p99": 646.32
+    }
+  ],
+  "race": {
+    "buyers": 100,
+    "paid": 10,
+    "stock_conflicts": 90,
+    "remaining": 0,
+    "p95_ms": 248.45,
+    "drain_ms": 123
+  },
+  "async_ms": {
+    "samples": [
+      223.988,
+      226.213,
+      226.326,
+      226.046,
+      229.958,
+      210.446,
+      239.912,
+      237.257,
+      244.631,
+      238.612
+    ],
+    "p50": 226.33,
+    "p95": 244.63,
+    "failed": 0
+  },
+  "replay": {
+    "posts": 12,
+    "orders": 1,
+    "payments": 1,
+    "reserved": 1
+  },
+  "FAIL": "FAILED",
+  "RETRY": "PAID",
+  "DELAY": "CANCELLED",
+  "DEAD": "CANCELLED",
+  "redis_offline": "PAID",
+  "payment_skipped_total": 1.0,
+  "payment_error_total": 4.0,
+  "payment_completed_total": 15.0
+}

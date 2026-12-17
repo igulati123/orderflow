@@ -1,0 +1,24 @@
+CPU(s):                                  4
+Model name:                              AMD EPYC 9V74 80-Core Processor
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.3Gi       7.0Gi        82Mi       6.8Gi        13Gi
+Swap:          3.0Gi          0B       3.0Gi
+Linux 7.0.0-1020-azure
+Docker Compose version v5.1.3
+CONTAINER                REPOSITORY          TAG                 PLATFORM            IMAGE ID            SIZE                CREATED
+orderflow-api-1          orderflow-api       latest              linux/amd64         07b33d4fb081        162MB               35 seconds ago
+orderflow-db-1           postgres            17-alpine           linux/amd64         af0fdbc877fc        120MB               28 hours ago
+orderflow-grafana-1      grafana/grafana     12.2.1              linux/amd64         35c41e0fd029        204MB               14 months ago
+orderflow-mq-1           rabbitmq            4-alpine            linux/amd64         43337eefeadf        90.6MB              28 hours ago
+orderflow-prometheus-1   prom/prometheus     v3.5.0              linux/amd64         63805ebb8d2b        124MB               17 months ago
+orderflow-redis-1        redis               7-alpine            linux/amd64         7f7d30b7fdd0        16.4MB              5 weeks ago
+orderflow-web-1          orderflow-web       latest              linux/amd64         f8248ea7232e        28.9MB              46 seconds ago
+orderflow-worker-1       orderflow-worker    latest              linux/amd64         12a3a6636d5b        162MB               35 seconds ago
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+Python 3.14.4
+playwright==1.66.0
+requests==2.32.5

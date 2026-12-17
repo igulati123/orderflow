@@ -6,3 +6,10 @@ evidence/
 *.log
 .idea/
 __pycache__/
+.venv/
+.env.*
+*.exec
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

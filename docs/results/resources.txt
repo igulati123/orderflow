@@ -1,0 +1,143 @@
+Thu Dec 17 06:47:34 UTC 2026
+orderflow-web-1 0.00% 4.742MiB / 15.61GiB
+orderflow-api-1 315.81% 345.1MiB / 15.61GiB
+orderflow-worker-1 2.88% 287.8MiB / 15.61GiB
+orderflow-mq-1 55.35% 154.3MiB / 15.61GiB
+orderflow-db-1 1.31% 60.75MiB / 15.61GiB
+orderflow-redis-1 0.36% 3.691MiB / 15.61GiB
+orderflow-prometheus-1 0.14% 22.38MiB / 15.61GiB
+orderflow-grafana-1 0.48% 102.8MiB / 15.61GiB
+Thu Dec 17 06:47:38 UTC 2026
+orderflow-web-1 0.00% 4.742MiB / 15.61GiB
+orderflow-api-1 243.03% 379.4MiB / 15.61GiB
+orderflow-worker-1 8.76% 288.6MiB / 15.61GiB
+orderflow-mq-1 1.05% 94.14MiB / 15.61GiB
+orderflow-db-1 30.13% 68.21MiB / 15.61GiB
+orderflow-redis-1 0.43% 3.938MiB / 15.61GiB
+orderflow-prometheus-1 0.56% 23.99MiB / 15.61GiB
+orderflow-grafana-1 0.15% 102.3MiB / 15.61GiB
+Thu Dec 17 06:47:42 UTC 2026
+orderflow-web-1 0.00% 4.742MiB / 15.61GiB
+orderflow-api-1 4.58% 383MiB / 15.61GiB
+orderflow-worker-1 17.63% 307.2MiB / 15.61GiB
+orderflow-mq-1 134.60% 94.39MiB / 15.61GiB
+orderflow-db-1 4.19% 68.27MiB / 15.61GiB
+orderflow-redis-1 0.34% 3.699MiB / 15.61GiB
+orderflow-prometheus-1 0.13% 24.65MiB / 15.61GiB
+orderflow-grafana-1 0.20% 102.3MiB / 15.61GiB
+Thu Dec 17 06:47:46 UTC 2026
+orderflow-web-1 0.00% 4.742MiB / 15.61GiB
+orderflow-api-1 1.07% 406.9MiB / 15.61GiB
+orderflow-worker-1 0.51% 321MiB / 15.61GiB
+orderflow-mq-1 99.12% 94.44MiB / 15.61GiB
+orderflow-db-1 0.21% 68.21MiB / 15.61GiB
+orderflow-prometheus-1 0.00% 24.62MiB / 15.61GiB
+orderflow-grafana-1 0.14% 102.3MiB / 15.61GiB
+Thu Dec 17 06:47:50 UTC 2026
+orderflow-web-1 0.00% 4.75MiB / 15.61GiB
+orderflow-api-1 269.10% 437.2MiB / 15.61GiB
+orderflow-worker-1 0.23% 320.8MiB / 15.61GiB
+orderflow-mq-1 0.21% 94.16MiB / 15.61GiB
+orderflow-db-1 1.59% 71.82MiB / 15.61GiB
+orderflow-redis-1 5.37% 4.492MiB / 15.61GiB
+orderflow-prometheus-1 0.51% 25.01MiB / 15.61GiB
+orderflow-grafana-1 0.17% 102.3MiB / 15.61GiB
+Thu Dec 17 06:47:54 UTC 2026
+orderflow-web-1 0.00% 4.75MiB / 15.61GiB
+orderflow-api-1 207.89% 443MiB / 15.61GiB
+orderflow-worker-1 4.23% 321.7MiB / 15.61GiB
+orderflow-mq-1 0.15% 94.42MiB / 15.61GiB
+orderflow-db-1 28.83% 72.98MiB / 15.61GiB
+orderflow-redis-1 0.40% 4.098MiB / 15.61GiB
+orderflow-prometheus-1 0.13% 24.99MiB / 15.61GiB
+orderflow-grafana-1 0.20% 102.5MiB / 15.61GiB
+Thu Dec 17 06:47:58 UTC 2026
+orderflow-web-1 0.00% 4.75MiB / 15.61GiB
+orderflow-api-1 89.41% 450.2MiB / 15.61GiB
+orderflow-worker-1 0.19% 321.1MiB / 15.61GiB
+orderflow-mq-1 0.13% 94.57MiB / 15.61GiB
+orderflow-db-1 27.41% 72.66MiB / 15.61GiB
+orderflow-redis-1 0.39% 4.598MiB / 15.61GiB
+orderflow-prometheus-1 0.00% 24.73MiB / 15.61GiB
+orderflow-grafana-1 0.17% 102.5MiB / 15.61GiB
+Thu Dec 17 06:48:02 UTC 2026
+orderflow-web-1 0.00% 4.75MiB / 15.61GiB
+orderflow-api-1 71.16% 457.8MiB / 15.61GiB
+orderflow-worker-1 0.19% 321.2MiB / 15.61GiB
+orderflow-mq-1 33.74% 132.8MiB / 15.61GiB
+orderflow-db-1 22.85% 72.82MiB / 15.61GiB
+orderflow-redis-1 1.30% 4.562MiB / 15.61GiB
+orderflow-prometheus-1 0.44% 24.76MiB / 15.61GiB
+orderflow-grafana-1 0.19% 102.5MiB / 15.61GiB
+Thu Dec 17 06:48:07 UTC 2026
+orderflow-web-1 0.00% 4.75MiB / 15.61GiB
+orderflow-api-1 86.50% 462.4MiB / 15.61GiB
+orderflow-worker-1 2.64% 321.7MiB / 15.61GiB
+orderflow-mq-1 0.35% 94.72MiB / 15.61GiB
+orderflow-db-1 4.12% 72.77MiB / 15.61GiB
+orderflow-redis-1 8.90% 4.375MiB / 15.61GiB
+orderflow-prometheus-1 0.13% 24.76MiB / 15.61GiB
+orderflow-grafana-1 0.19% 102.7MiB / 15.61GiB
+Thu Dec 17 06:48:11 UTC 2026
+orderflow-web-1 0.00% 4.75MiB / 15.61GiB
+orderflow-api-1 91.50% 462.2MiB / 15.61GiB
+orderflow-worker-1 0.31% 322MiB / 15.61GiB
+orderflow-mq-1 0.17% 94.34MiB / 15.61GiB
+orderflow-db-1 1.80% 73.66MiB / 15.61GiB
+orderflow-redis-1 8.89% 4.344MiB / 15.61GiB
+orderflow-prometheus-1 0.53% 25.23MiB / 15.61GiB
+orderflow-grafana-1 0.14% 102.7MiB / 15.61GiB
+Thu Dec 17 06:48:15 UTC 2026
+orderflow-web-1 0.00% 4.75MiB / 15.61GiB
+orderflow-api-1 55.34% 462.6MiB / 15.61GiB
+orderflow-worker-1 6.01% 323.4MiB / 15.61GiB
+orderflow-mq-1 123.32% 94.25MiB / 15.61GiB
+orderflow-db-1 22.21% 73.3MiB / 15.61GiB
+orderflow-redis-1 0.39% 4.125MiB / 15.61GiB
+orderflow-prometheus-1 0.14% 25.58MiB / 15.61GiB
+orderflow-grafana-1 0.20% 102.7MiB / 15.61GiB
+Thu Dec 17 06:48:19 UTC 2026
+orderflow-web-1 0.00% 4.75MiB / 15.61GiB
+orderflow-api-1 68.13% 463MiB / 15.61GiB
+orderflow-worker-1 0.16% 322.7MiB / 15.61GiB
+orderflow-mq-1 0.12% 94.24MiB / 15.61GiB
+orderflow-db-1 31.94% 73.68MiB / 15.61GiB
+orderflow-redis-1 0.41% 4.617MiB / 15.61GiB
+orderflow-prometheus-1 0.05% 25.5MiB / 15.61GiB
+orderflow-grafana-1 0.19% 102.7MiB / 15.61GiB
+Thu Dec 17 06:48:23 UTC 2026
+orderflow-web-1 0.00% 4.75MiB / 15.61GiB
+orderflow-api-1 92.39% 466.2MiB / 15.61GiB
+orderflow-worker-1 0.15% 322.7MiB / 15.61GiB
+orderflow-mq-1 0.13% 94.54MiB / 15.61GiB
+orderflow-db-1 12.72% 73.48MiB / 15.61GiB
+orderflow-redis-1 3.57% 4.539MiB / 15.61GiB
+orderflow-prometheus-1 0.00% 25.06MiB / 15.61GiB
+orderflow-grafana-1 0.18% 102.9MiB / 15.61GiB
+Thu Dec 17 06:48:27 UTC 2026
+orderflow-web-1 0.00% 4.75MiB / 15.61GiB
+orderflow-api-1 79.37% 466.1MiB / 15.61GiB
+orderflow-worker-1 2.81% 323.2MiB / 15.61GiB
+orderflow-mq-1 0.32% 94.67MiB / 15.61GiB
+orderflow-db-1 0.24% 73.2MiB / 15.61GiB
+orderflow-redis-1 9.29% 4.309MiB / 15.61GiB
+orderflow-prometheus-1 0.15% 25.1MiB / 15.61GiB
+orderflow-grafana-1 0.17% 102.7MiB / 15.61GiB
+Thu Dec 17 06:48:31 UTC 2026
+orderflow-web-1 0.00% 4.809MiB / 15.61GiB
+orderflow-api-1 0.34% 465.3MiB / 15.61GiB
+orderflow-worker-1 0.14% 323.4MiB / 15.61GiB
+orderflow-mq-1 21.49% 130.9MiB / 15.61GiB
+orderflow-db-1 3.97% 73.46MiB / 15.61GiB
+orderflow-redis-1 0.29% 3.605MiB / 15.61GiB
+orderflow-prometheus-1 0.00% 32.09MiB / 15.61GiB
+orderflow-grafana-1 0.14% 104.4MiB / 15.61GiB
+Thu Dec 17 06:48:35 UTC 2026
+orderflow-web-1 0.00% 4.809MiB / 15.61GiB
+orderflow-api-1 5.27% 465.5MiB / 15.61GiB
+orderflow-worker-1 0.15% 323MiB / 15.61GiB
+orderflow-mq-1 0.12% 94.7MiB / 15.61GiB
+orderflow-db-1 0.24% 73.7MiB / 15.61GiB
+orderflow-redis-1 0.30% 4.105MiB / 15.61GiB
+orderflow-prometheus-1 0.35% 32.23MiB / 15.61GiB
+orderflow-grafana-1 0.30% 104.6MiB / 15.61GiB

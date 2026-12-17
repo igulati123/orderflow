@@ -1,0 +1,13 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+orderflow,shop,Messaging,0,15,0,0,0,6,0,3,0,3
+orderflow,shop,Orders,6,577,3,30,0,109,3,31,0,17
+orderflow,shop,Relay,0,74,0,4,0,14,0,5,0,3
+orderflow,shop,Shop.Credentials,0,15,0,0,0,2,0,2,0,2
+orderflow,shop,Shop,17,291,4,8,2,53,4,15,0,13
+orderflow,shop,Processor,2,175,2,16,0,37,2,10,0,3
+orderflow,shop,Orders.Mode,0,39,0,0,0,7,0,1,0,1
+orderflow,shop,Shop.new OncePerRequestFilter() {...},0,19,0,0,0,6,0,2,0,2
+orderflow,shop,Catalog.new TransactionSynchronization() {...},0,10,0,0,0,3,0,2,0,2
+orderflow,shop,Orders.Line,0,44,1,3,0,4,1,4,0,3
+orderflow,shop,Catalog,16,292,7,26,4,64,7,19,0,8
+orderflow,shop,Catalog.Item,0,18,0,0,0,1,0,1,0,1
