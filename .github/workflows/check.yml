@@ -34,7 +34,11 @@ jobs:
           source .env
           export ADMIN_KEY
           python tests/browser.py
-
+          (lscpu | grep -E 'Model name|^CPU\(s\)|Thread|Core'; free -h; uname -sr; docker compose version; docker compose --profile metrics images; java -version 2>&1; python --version; pip freeze | grep -E '^(requests|playwright)==') > evidence/environment.txt
+          (while true; do date -u; docker stats --no-stream --format '{{.Name}} {{.CPUPerc}} {{.MemUsage}}'; sleep 2; done) > evidence/resources.txt &
+          monitor=$!
+          python tests/commerce.py
+          kill "$monitor"
       - name: Coverage
         run: |
           docker compose stop api worker
